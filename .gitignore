@@ -13,3 +13,6 @@ test-results
 *.tsbuildinfo
 next-env.d.ts
 .claude/.cc-writes
+
+# Third-party reference material, kept on this computer only
+reference/reference-video.mp4
