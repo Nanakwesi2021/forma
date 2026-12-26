@@ -1,0 +1,64 @@
+[
+  {
+    "id": "accra",
+    "name": "Accra",
+    "description": "Greater Accra Region",
+    "fee": 3000,
+    "freeOver": 150000,
+    "eta": "1 to 2 working days",
+    "international": false,
+    "status": "active",
+    "regions": [
+      "Greater Accra"
+    ]
+  },
+  {
+    "id": "ghana",
+    "name": "Rest of Ghana",
+    "description": "All other regions",
+    "fee": 6000,
+    "freeOver": 250000,
+    "eta": "2 to 5 working days",
+    "international": false,
+    "status": "active",
+    "regions": [
+      "Ahafo",
+      "Ashanti",
+      "Bono",
+      "Bono East",
+      "Central",
+      "Eastern",
+      "North East",
+      "Northern",
+      "Oti",
+      "Savannah",
+      "Upper East",
+      "Upper West",
+      "Volta",
+      "Western",
+      "Western North"
+    ]
+  },
+  {
+    "id": "west-africa",
+    "name": "West Africa",
+    "description": "Not open yet",
+    "fee": 0,
+    "freeOver": null,
+    "eta": "",
+    "international": true,
+    "status": "draft",
+    "regions": []
+  },
+  {
+    "id": "worldwide",
+    "name": "Worldwide",
+    "description": "Not open yet",
+    "fee": 0,
+    "freeOver": null,
+    "eta": "",
+    "international": true,
+    "status": "draft",
+    "regions": []
+  }
+]

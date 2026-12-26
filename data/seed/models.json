@@ -1,0 +1,62 @@
+[
+  {
+    "id": "model-1",
+    "name": "Model 01",
+    "gender": "men",
+    "image": "/images/models/look-1.webp",
+    "near": "/images/models/look-1-near.webp",
+    "far": "/images/models/look-1-far.webp",
+    "alt": "Man in a burgundy zip overshirt, light wash wide leg jeans, white sneakers and wraparound sunglasses",
+    "cutout": true
+  },
+  {
+    "id": "model-2",
+    "name": "Model 02",
+    "gender": "women",
+    "image": "/images/models/look-2.webp",
+    "near": "/images/models/look-2-near.webp",
+    "far": "/images/models/look-2-far.webp",
+    "alt": "Woman in a white rib tank, olive parachute cargos and black sneakers",
+    "cutout": true
+  },
+  {
+    "id": "model-3",
+    "name": "Model 03",
+    "gender": "men",
+    "image": "/images/models/look-3.webp",
+    "near": "/images/models/look-3-near.webp",
+    "far": "/images/models/look-3-far.webp",
+    "alt": "Man in a black boxy tee, stone pleated trousers and grey sneakers",
+    "cutout": true
+  },
+  {
+    "id": "model-4",
+    "name": "Model 04",
+    "gender": "women",
+    "image": "/images/models/look-4.webp",
+    "near": "/images/models/look-4-near.webp",
+    "far": "/images/models/look-4-far.webp",
+    "alt": "Woman in a cropped brown leather bomber, indigo wide leg denim and black loafers",
+    "cutout": true
+  },
+  {
+    "id": "model-5",
+    "name": "Model 05",
+    "gender": "men",
+    "image": "/images/models/look-5.webp",
+    "near": "/images/models/look-5-near.webp",
+    "far": "/images/models/look-5-far.webp",
+    "alt": "Man in a white heavyweight tee, washed black jeans and burgundy suede sneakers",
+    "cutout": true
+  },
+  {
+    "id": "model-6",
+    "name": "Model 06",
+    "gender": "men",
+    "image": "/images/models/look-6.webp",
+    "near": "/images/models/look-6-near.webp",
+    "far": "/images/models/look-6-far.webp",
+    "alt": "Man in a moss green crew sweatshirt, coffee drape trousers and ivory sneakers",
+    "cutout": true
+  }
+]

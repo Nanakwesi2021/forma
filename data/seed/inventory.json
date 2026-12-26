@@ -1,0 +1,314 @@
+[
+  {
+    "id": "zip-overshirt",
+    "stock": {
+      "burgundy|XS": 0,
+      "burgundy|S": 10,
+      "burgundy|M": 3,
+      "burgundy|L": 11,
+      "burgundy|XL": 20,
+      "burgundy|XXL": 18,
+      "forest|XS": 21,
+      "forest|S": 12,
+      "forest|M": 18,
+      "forest|L": 0,
+      "forest|XL": 14,
+      "forest|XXL": 21,
+      "midnight|XS": 2,
+      "midnight|S": 18,
+      "midnight|M": 16,
+      "midnight|L": 23,
+      "midnight|XL": 11,
+      "midnight|XXL": 11
+    }
+  },
+  {
+    "id": "rib-tank",
+    "stock": {
+      "white|XS": 1,
+      "white|S": 10,
+      "white|M": 16,
+      "white|L": 22,
+      "white|XL": 0,
+      "white|XXL": 16,
+      "sand|XS": 13,
+      "sand|S": 3,
+      "sand|M": 0,
+      "sand|L": 11,
+      "sand|XL": 23,
+      "sand|XXL": 8
+    }
+  },
+  {
+    "id": "box-tee",
+    "stock": {
+      "black|XS": 10,
+      "black|S": 13,
+      "black|M": 15,
+      "black|L": 9,
+      "black|XL": 14,
+      "black|XXL": 17
+    }
+  },
+  {
+    "id": "wide-leg-jeans",
+    "stock": {
+      "light-wash|26": 15,
+      "light-wash|28": 18,
+      "light-wash|30": 12,
+      "light-wash|32": 10,
+      "light-wash|34": 12,
+      "light-wash|36": 12
+    }
+  },
+  {
+    "id": "parachute-cargo",
+    "stock": {
+      "olive|26": 22,
+      "olive|28": 3,
+      "olive|30": 0,
+      "olive|32": 8,
+      "olive|34": 0,
+      "olive|36": 9
+    }
+  },
+  {
+    "id": "pleat-trouser",
+    "stock": {
+      "stone|26": 7,
+      "stone|28": 16,
+      "stone|30": 3,
+      "stone|32": 22,
+      "stone|34": 23,
+      "stone|36": 10,
+      "slate|26": 0,
+      "slate|28": 6,
+      "slate|30": 0,
+      "slate|32": 9,
+      "slate|34": 14,
+      "slate|36": 9
+    }
+  },
+  {
+    "id": "cropped-bomber",
+    "stock": {
+      "espresso|XS": 9,
+      "espresso|S": 22,
+      "espresso|M": 2,
+      "espresso|L": 0,
+      "espresso|XL": 17,
+      "espresso|XXL": 5
+    }
+  },
+  {
+    "id": "heavyweight-tee",
+    "stock": {
+      "white|XS": 8,
+      "white|S": 16,
+      "white|M": 10,
+      "white|L": 1,
+      "white|XL": 6,
+      "white|XXL": 19,
+      "bone|XS": 14,
+      "bone|S": 0,
+      "bone|M": 3,
+      "bone|L": 3,
+      "bone|XL": 5,
+      "bone|XXL": 22,
+      "sky|XS": 24,
+      "sky|S": 13,
+      "sky|M": 19,
+      "sky|L": 12,
+      "sky|XL": 2,
+      "sky|XXL": 16
+    }
+  },
+  {
+    "id": "studio-crew",
+    "stock": {
+      "moss|XS": 17,
+      "moss|S": 11,
+      "moss|M": 13,
+      "moss|L": 1,
+      "moss|XL": 24,
+      "moss|XXL": 22,
+      "navy|XS": 8,
+      "navy|S": 7,
+      "navy|M": 16,
+      "navy|L": 23,
+      "navy|XL": 8,
+      "navy|XXL": 8,
+      "clay|XS": 15,
+      "clay|S": 15,
+      "clay|M": 12,
+      "clay|L": 5,
+      "clay|XL": 15,
+      "clay|XXL": 3
+    }
+  },
+  {
+    "id": "loose-fit-denim",
+    "stock": {
+      "indigo|26": 9,
+      "indigo|28": 13,
+      "indigo|30": 0,
+      "indigo|32": 21,
+      "indigo|34": 23,
+      "indigo|36": 24
+    }
+  },
+  {
+    "id": "fade-jeans",
+    "stock": {
+      "washed-black|26": 0,
+      "washed-black|28": 17,
+      "washed-black|30": 22,
+      "washed-black|32": 0,
+      "washed-black|34": 1,
+      "washed-black|36": 1
+    }
+  },
+  {
+    "id": "drape-trouser",
+    "stock": {
+      "coffee|26": 0,
+      "coffee|28": 23,
+      "coffee|30": 1,
+      "coffee|32": 3,
+      "coffee|34": 14,
+      "coffee|36": 13
+    }
+  },
+  {
+    "id": "court-low",
+    "stock": {
+      "ivory|38": 20,
+      "ivory|39": 13,
+      "ivory|40": 0,
+      "ivory|41": 3,
+      "ivory|42": 8,
+      "ivory|43": 15,
+      "ivory|44": 1,
+      "ivory|45": 8,
+      "sage|38": 0,
+      "sage|39": 17,
+      "sage|40": 14,
+      "sage|41": 6,
+      "sage|42": 11,
+      "sage|43": 0,
+      "sage|44": 0,
+      "sage|45": 6,
+      "clay|38": 3,
+      "clay|39": 20,
+      "clay|40": 22,
+      "clay|41": 21,
+      "clay|42": 16,
+      "clay|43": 13,
+      "clay|44": 14,
+      "clay|45": 19
+    }
+  },
+  {
+    "id": "terra-trail",
+    "stock": {
+      "black|38": 17,
+      "black|39": 22,
+      "black|40": 24,
+      "black|41": 14,
+      "black|42": 24,
+      "black|43": 6,
+      "black|44": 22,
+      "black|45": 19
+    }
+  },
+  {
+    "id": "arc-runner",
+    "stock": {
+      "silver|38": 20,
+      "silver|39": 1,
+      "silver|40": 7,
+      "silver|41": 21,
+      "silver|42": 19,
+      "silver|43": 13,
+      "silver|44": 16,
+      "silver|45": 10,
+      "ice|38": 13,
+      "ice|39": 8,
+      "ice|40": 9,
+      "ice|41": 21,
+      "ice|42": 18,
+      "ice|43": 7,
+      "ice|44": 23,
+      "ice|45": 0
+    }
+  },
+  {
+    "id": "lug-loafer",
+    "stock": {
+      "black|38": 2,
+      "black|39": 0,
+      "black|40": 22,
+      "black|41": 1,
+      "black|42": 18,
+      "black|43": 1,
+      "black|44": 5,
+      "black|45": 16
+    }
+  },
+  {
+    "id": "pace-low",
+    "stock": {
+      "burgundy|38": 7,
+      "burgundy|39": 19,
+      "burgundy|40": 15,
+      "burgundy|41": 20,
+      "burgundy|42": 19,
+      "burgundy|43": 7,
+      "burgundy|44": 0,
+      "burgundy|45": 9,
+      "forest|38": 10,
+      "forest|39": 2,
+      "forest|40": 21,
+      "forest|41": 3,
+      "forest|42": 0,
+      "forest|43": 13,
+      "forest|44": 18,
+      "forest|45": 7,
+      "navy|38": 15,
+      "navy|39": 13,
+      "navy|40": 20,
+      "navy|41": 23,
+      "navy|42": 8,
+      "navy|43": 8,
+      "navy|44": 3,
+      "navy|45": 6
+    }
+  },
+  {
+    "id": "field-runner",
+    "stock": {
+      "sand|38": 0,
+      "sand|39": 23,
+      "sand|40": 24,
+      "sand|41": 8,
+      "sand|42": 0,
+      "sand|43": 16,
+      "sand|44": 1,
+      "sand|45": 9,
+      "mist|38": 0,
+      "mist|39": 0,
+      "mist|40": 0,
+      "mist|41": 14,
+      "mist|42": 19,
+      "mist|43": 19,
+      "mist|44": 17,
+      "mist|45": 20
+    }
+  },
+  {
+    "id": "halo-wrap",
+    "stock": {
+      "gloss-black|One size": 19
+    }
+  }
+]

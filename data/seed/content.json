@@ -1,0 +1,62 @@
+[
+  {
+    "id": "home-lookbook",
+    "title": "Try the Look.",
+    "body": "Six looks, styled head to toe. Tap a pin to see the piece."
+  },
+  {
+    "id": "home-footwear",
+    "title": "Footwear",
+    "body": ""
+  },
+  {
+    "id": "home-manifesto",
+    "title": "FORM FIRST.",
+    "body": "We start with the silhouette and take away everything it does not need. What is left is made to be worn often."
+  },
+  {
+    "id": "home-eyewear",
+    "title": "Halo Wrap",
+    "body": "One continuous curve from lens to temple.",
+    "image": "/images/campaign/halo.webp",
+    "productId": "halo-wrap"
+  },
+  {
+    "id": "home-new",
+    "title": "Just in",
+    "body": ""
+  },
+  {
+    "id": "contact",
+    "title": "Contact",
+    "body": "Questions about sizing, an order or a return? Send us a note and we will reply by email."
+  },
+  {
+    "id": "about",
+    "title": "Clothes with a clear outline.",
+    "body": "FORMA is a fashion label based in Accra, Ghana.\n\n## Silhouette before surface\nEvery piece begins as an outline. Wide legs, dropped shoulders and cropped hems do the talking, so the fabric can stay quiet.\n\n## Styled as a whole\nWe design in looks, not single items. Each one is shown head to toe on a person, and every piece in it can be shopped, swapped or left out.\n\n## A small, steady range\nEighteen pieces and one pair of sunglasses, made to be mixed with each other."
+  },
+  {
+    "id": "shipping",
+    "draft": true,
+    "title": "Shipping and Returns",
+    "body": "## Delivery\nWe deliver across Ghana. Fees and delivery times are shown at checkout and depend on your region.\n\n## Tracking\nEvery order gets a number. Enter it with your email on the order tracking page to see where your parcel is.\n\n## Returns\nUnworn pieces with their tags can be returned within 14 days of delivery. Start a return from the order page.\n\n## Refunds\nRefunds go back to the original payment method after we receive and check the return.\n\n## International\nWe do not ship outside Ghana yet."
+  },
+  {
+    "id": "faq",
+    "title": "Questions",
+    "body": "## How do I choose a size?\nOpen the size guide on any product page. Enter your chest, waist or foot measurement and it will suggest a size.\n\n## Can I buy one piece from a look?\nYes. Remove the pieces you do not want from the In This Look panel, or tap a pin to add a single item.\n\n## What does closest match mean?\nIt means the piece on the model is similar to the one we sell, but not identical. The product page shows exactly what you will receive.\n\n## What is a digital colour preview?\nSome colours are shown as a digital recolour of another photograph. The label appears wherever that is the case.\n\n## Do I need an account?\nNo. You can check out as a guest and track your order with its number and your email.\n\n## Which payments do you accept?\nMobile Money and card are planned. This preview store simulates payment and never charges you."
+  },
+  {
+    "id": "privacy",
+    "draft": true,
+    "title": "Privacy Policy",
+    "body": "## What we collect\nYour name, email, phone number and delivery address when you order, and your name and email when you register or contact us.\n\n## What stays on your device\nYour bag, wishlist, saved outfits and recently viewed items are stored in your browser and are not sent to us until you order.\n\n## How we use it\nTo deliver orders, answer questions and handle returns. We do not sell personal information.\n\n## Cookies\nWe set one cookie to keep you signed in. We do not use advertising cookies.\n\n## Your choices\nYou can ask us to show, correct or delete your information through the contact page."
+  },
+  {
+    "id": "terms",
+    "draft": true,
+    "title": "Terms and Conditions",
+    "body": "## Orders\nAn order is accepted when we confirm it. We may cancel an order if a piece is out of stock or a price is clearly wrong.\n\n## Prices\nPrices are in Ghana cedis. Delivery is added at checkout.\n\n## Product images\nColours can look different from screen to screen. Digital colour previews are labelled.\n\n## Returns\nReturns follow the policy on the shipping and returns page.\n\n## Preview store\nThis site is a preview. Orders are simulated, no payment is taken and nothing is shipped."
+  }
+]

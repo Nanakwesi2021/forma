@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "forma", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 },
+    { "name": "forma-test", "runtimeExecutable": "env", "runtimeArgs": ["FORMA_DATA_DIR=data/test", "npm", "run", "preview"], "port": 3100 }
+  ]
+}

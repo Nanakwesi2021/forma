@@ -1,0 +1,29 @@
+[
+  {
+    "id": "FORMA10",
+    "kind": "percent",
+    "value": 10,
+    "minSubtotal": 0,
+    "expires": "",
+    "status": "active",
+    "maxUses": null
+  },
+  {
+    "id": "ACCRA50",
+    "kind": "fixed",
+    "value": 5000,
+    "minSubtotal": 60000,
+    "expires": "",
+    "status": "active",
+    "maxUses": null
+  },
+  {
+    "id": "SUMMER25",
+    "kind": "percent",
+    "value": 25,
+    "minSubtotal": 0,
+    "expires": "2026-09-01T00:00:00.000Z",
+    "status": "active",
+    "maxUses": null
+  }
+]

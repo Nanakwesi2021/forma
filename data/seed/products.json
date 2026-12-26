@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "zip-overshirt",
+    "name": "Zip Overshirt",
+    "department": "clothing",
+    "category": "shirts",
+    "gender": [
+      "men"
+    ],
+    "price": 45000,
+    "description": "A boxy cut with a pointed collar, short sleeves and a silver zip.",
+    "details": [
+      "Boxy fit",
+      "Pointed collar",
+      "Full silver zip",
+      "Short sleeves"
+    ],
+    "material": "Cotton twill",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "apparel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      {
+        "id": "burgundy",
+        "name": "Burgundy",
+        "hex": "#5c1a2c",
+        "image": "/images/products/zip-overshirt.webp"
+      },
+      {
+        "id": "forest",
+        "name": "Forest",
+        "hex": "#1f5a38",
+        "image": "/images/products/zip-overshirt-forest.webp",
+        "preview": true
+      },
+      {
+        "id": "midnight",
+        "name": "Midnight",
+        "hex": "#25386b",
+        "image": "/images/products/zip-overshirt-midnight.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/zip-overshirt-worn.webp",
+        "alt": "Zip Overshirt worn in Look 01",
+        "kind": "worn",
+        "caption": "As styled in Look 01. Details vary slightly from the piece sold"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "wide-leg-jeans",
+      "court-low",
+      "halo-wrap"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-20T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "rib-tank",
+    "name": "Rib Tank",
+    "department": "clothing",
+    "category": "tshirts",
+    "gender": [
+      "women"
+    ],
+    "price": 19000,
+    "description": "A close fit with fine ribbing and a scoop neckline.",
+    "details": [
+      "Close fit",
+      "Fine rib",
+      "Scoop neckline"
+    ],
+    "material": "Ribbed cotton",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "apparel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      {
+        "id": "white",
+        "name": "White",
+        "hex": "#f4f4f2",
+        "image": "/images/products/rib-tank.webp"
+      },
+      {
+        "id": "sand",
+        "name": "Sand",
+        "hex": "#d9c9ae",
+        "image": "/images/products/rib-tank-sand.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/rib-tank-worn.webp",
+        "alt": "Rib Tank worn in Look 02",
+        "kind": "worn",
+        "caption": "As styled in Look 02"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "parachute-cargo",
+      "terra-trail",
+      "cropped-bomber"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "box-tee",
+    "name": "Box Tee",
+    "department": "clothing",
+    "category": "tshirts",
+    "gender": [
+      "unisex"
+    ],
+    "price": 24000,
+    "description": "Dropped shoulders, a wide body and a sturdy crew neck.",
+    "details": [
+      "Boxy fit",
+      "Dropped shoulders",
+      "Ribbed crew neck"
+    ],
+    "material": "Cotton jersey",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "apparel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      {
+        "id": "black",
+        "name": "Black",
+        "hex": "#141414",
+        "image": "/images/products/box-tee.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/box-tee-worn.webp",
+        "alt": "Box Tee worn in Look 03",
+        "kind": "worn",
+        "caption": "As styled in Look 03"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "pleat-trouser",
+      "arc-runner",
+      "wide-leg-jeans"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-03T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "wide-leg-jeans",
+    "name": "Wide Leg Jeans",
+    "department": "clothing",
+    "category": "jeans",
+    "gender": [
+      "unisex"
+    ],
+    "price": 55000,
+    "description": "Relaxed blue denim with a long, wide leg and a soft fade.",
+    "details": [
+      "Wide leg",
+      "Five pockets",
+      "Soft fade",
+      "Full length"
+    ],
+    "material": "Cotton denim",
+    "care": [
+      "Wash inside out in cold water",
+      "Wash separately the first few times",
+      "Line dry",
+      "Do not bleach"
+    ],
+    "sizeSystem": "waist",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colours": [
+      {
+        "id": "light-wash",
+        "name": "Light wash",
+        "hex": "#9db4c6",
+        "image": "/images/products/wide-leg-jeans.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/wide-leg-jeans-worn.webp",
+        "alt": "Wide Leg Jeans worn in Look 01",
+        "kind": "worn",
+        "caption": "As styled in Look 01"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "zip-overshirt",
+      "court-low",
+      "heavyweight-tee"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-04T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "parachute-cargo",
+    "name": "Parachute Cargo",
+    "department": "clothing",
+    "category": "trousers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 49000,
+    "description": "Roomy cargo pockets and adjustable drawcords at the waist and cuffs.",
+    "details": [
+      "Loose fit",
+      "Cargo pockets",
+      "Drawcord waist",
+      "Adjustable cuffs"
+    ],
+    "material": "Lightweight woven cotton",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "waist",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colours": [
+      {
+        "id": "olive",
+        "name": "Olive",
+        "hex": "#4c5232",
+        "image": "/images/products/parachute-cargo.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/parachute-cargo-worn.webp",
+        "alt": "Parachute Cargo worn in Look 02",
+        "kind": "worn",
+        "caption": "As styled in Look 02"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "rib-tank",
+      "terra-trail",
+      "studio-crew"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-24T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "pleat-trouser",
+    "name": "Pleat Trouser",
+    "department": "clothing",
+    "category": "trousers",
+    "gender": [
+      "men"
+    ],
+    "price": 46000,
+    "description": "A front pleat gives these wide cotton trousers a soft drape.",
+    "details": [
+      "Wide leg",
+      "Front pleats",
+      "Soft drape"
+    ],
+    "material": "Cotton twill",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "waist",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colours": [
+      {
+        "id": "stone",
+        "name": "Stone",
+        "hex": "#c8b89d",
+        "image": "/images/products/pleat-trouser.webp"
+      },
+      {
+        "id": "slate",
+        "name": "Slate",
+        "hex": "#72756f",
+        "image": "/images/products/pleat-trouser-slate.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/pleat-trouser-worn.webp",
+        "alt": "Pleat Trouser worn in Look 03",
+        "kind": "worn",
+        "caption": "As styled in Look 03"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "box-tee",
+      "arc-runner",
+      "lug-loafer"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-06T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "cropped-bomber",
+    "name": "Cropped Bomber",
+    "department": "clothing",
+    "category": "jackets",
+    "gender": [
+      "women"
+    ],
+    "price": 89000,
+    "description": "A cropped leather jacket with a full zip and gathered hem.",
+    "details": [
+      "Cropped length",
+      "Full front zip",
+      "Gathered hem",
+      "Two welt pockets"
+    ],
+    "material": "Leather",
+    "care": [
+      "Wipe with a soft, dry cloth",
+      "Keep away from direct heat",
+      "Store on a wide hanger",
+      "Specialist leather clean only"
+    ],
+    "sizeSystem": "apparel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      {
+        "id": "espresso",
+        "name": "Espresso",
+        "hex": "#3a241e",
+        "image": "/images/products/cropped-bomber.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/cropped-bomber-worn.webp",
+        "alt": "Cropped Bomber worn in Look 04",
+        "kind": "worn",
+        "caption": "As styled in Look 04. Details vary slightly from the piece sold"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "loose-fit-denim",
+      "lug-loafer",
+      "rib-tank"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-26T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "heavyweight-tee",
+    "name": "Heavyweight Tee",
+    "department": "clothing",
+    "category": "tshirts",
+    "gender": [
+      "unisex"
+    ],
+    "price": 25000,
+    "description": "A relaxed tee in thick cotton jersey with a ribbed collar.",
+    "details": [
+      "Relaxed fit",
+      "Thick jersey",
+      "Ribbed collar"
+    ],
+    "material": "Heavyweight cotton jersey",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "apparel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      {
+        "id": "white",
+        "name": "White",
+        "hex": "#f4f4f2",
+        "image": "/images/products/heavyweight-tee.webp"
+      },
+      {
+        "id": "bone",
+        "name": "Bone",
+        "hex": "#ded2bd",
+        "image": "/images/products/heavyweight-tee-bone.webp",
+        "preview": true
+      },
+      {
+        "id": "sky",
+        "name": "Sky",
+        "hex": "#b5cbe0",
+        "image": "/images/products/heavyweight-tee-sky.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/heavyweight-tee-worn.webp",
+        "alt": "Heavyweight Tee worn in Look 05",
+        "kind": "worn",
+        "caption": "As styled in Look 05"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "fade-jeans",
+      "pace-low",
+      "drape-trouser"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-08T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "studio-crew",
+    "name": "Studio Crew",
+    "department": "clothing",
+    "category": "sweatshirts",
+    "gender": [
+      "unisex"
+    ],
+    "price": 38000,
+    "description": "An oversized sweatshirt with a brushed interior and ribbed cuffs.",
+    "details": [
+      "Oversized fit",
+      "Brushed interior",
+      "Ribbed cuffs and hem"
+    ],
+    "material": "Brushed cotton fleece",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "apparel",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colours": [
+      {
+        "id": "moss",
+        "name": "Moss",
+        "hex": "#46552f",
+        "image": "/images/products/studio-crew.webp"
+      },
+      {
+        "id": "navy",
+        "name": "Navy",
+        "hex": "#2c4a86",
+        "image": "/images/products/studio-crew-navy.webp",
+        "preview": true
+      },
+      {
+        "id": "clay",
+        "name": "Clay",
+        "hex": "#94492b",
+        "image": "/images/products/studio-crew-clay.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/studio-crew-worn.webp",
+        "alt": "Studio Crew worn in Look 06",
+        "kind": "worn",
+        "caption": "As styled in Look 06"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "drape-trouser",
+      "field-runner",
+      "fade-jeans"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-20T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "loose-fit-denim",
+    "name": "Loose Fit Denim",
+    "department": "clothing",
+    "category": "jeans",
+    "gender": [
+      "women"
+    ],
+    "price": 58000,
+    "description": "Dark denim with contrast stitching and a relaxed leg.",
+    "details": [
+      "Relaxed leg",
+      "Contrast stitching",
+      "Five pockets"
+    ],
+    "material": "Cotton denim",
+    "care": [
+      "Wash inside out in cold water",
+      "Wash separately the first few times",
+      "Line dry",
+      "Do not bleach"
+    ],
+    "sizeSystem": "waist",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colours": [
+      {
+        "id": "indigo",
+        "name": "Indigo",
+        "hex": "#1d2742",
+        "image": "/images/products/loose-fit-denim.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/loose-fit-denim-worn.webp",
+        "alt": "Loose Fit Denim worn in Look 04",
+        "kind": "worn",
+        "caption": "As styled in Look 04"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "cropped-bomber",
+      "lug-loafer",
+      "heavyweight-tee"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-10T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "fade-jeans",
+    "name": "Fade Jeans",
+    "department": "clothing",
+    "category": "jeans",
+    "gender": [
+      "men"
+    ],
+    "price": 54000,
+    "description": "A wide cut with a worn finish through the thighs.",
+    "details": [
+      "Wide cut",
+      "Worn finish",
+      "Five pockets"
+    ],
+    "material": "Cotton denim",
+    "care": [
+      "Wash inside out in cold water",
+      "Wash separately the first few times",
+      "Line dry",
+      "Do not bleach"
+    ],
+    "sizeSystem": "waist",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colours": [
+      {
+        "id": "washed-black",
+        "name": "Washed black",
+        "hex": "#38383a",
+        "image": "/images/products/fade-jeans.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/fade-jeans-worn.webp",
+        "alt": "Fade Jeans worn in Look 05",
+        "kind": "worn",
+        "caption": "As styled in Look 05"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "heavyweight-tee",
+      "pace-low",
+      "studio-crew"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-11T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "drape-trouser",
+    "name": "Drape Trouser",
+    "department": "clothing",
+    "category": "trousers",
+    "gender": [
+      "men"
+    ],
+    "price": 48000,
+    "description": "A roomy pleated trouser with a full break over the shoe.",
+    "details": [
+      "Roomy fit",
+      "Front pleats",
+      "Full break"
+    ],
+    "material": "Cotton twill",
+    "care": [
+      "Machine wash cold with similar colours",
+      "Do not bleach",
+      "Line dry in shade",
+      "Warm iron on the reverse"
+    ],
+    "sizeSystem": "waist",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colours": [
+      {
+        "id": "coffee",
+        "name": "Coffee",
+        "hex": "#3f2a20",
+        "image": "/images/products/drape-trouser.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/drape-trouser-worn.webp",
+        "alt": "Drape Trouser worn in Look 06",
+        "kind": "worn",
+        "caption": "As styled in Look 06"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "studio-crew",
+      "field-runner",
+      "box-tee"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-23T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "court-low",
+    "name": "Court Low",
+    "department": "footwear",
+    "category": "sneakers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 75000,
+    "description": "Clean leather panels and a tonal cupsole on a low court silhouette.",
+    "details": [
+      "Low profile",
+      "Leather panels",
+      "Tonal cupsole"
+    ],
+    "material": "Leather upper, rubber sole",
+    "care": [
+      "Wipe with a damp cloth",
+      "Air dry away from heat",
+      "Store with shoe trees or tissue"
+    ],
+    "sizeSystem": "eu",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      {
+        "id": "ivory",
+        "name": "Ivory",
+        "hex": "#ece8dd",
+        "image": "/images/products/court-low.webp"
+      },
+      {
+        "id": "sage",
+        "name": "Sage",
+        "hex": "#b3c7a2",
+        "image": "/images/products/court-low-sage.webp",
+        "preview": true
+      },
+      {
+        "id": "clay",
+        "name": "Clay",
+        "hex": "#d3a288",
+        "image": "/images/products/court-low-clay.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [],
+    "videos": [],
+    "pairsWith": [
+      "wide-leg-jeans",
+      "zip-overshirt",
+      "rib-tank"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-13T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "terra-trail",
+    "name": "Terra Trail",
+    "department": "footwear",
+    "category": "sneakers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 86000,
+    "description": "A layered mesh upper with a lugged rubber sole.",
+    "details": [
+      "Layered mesh",
+      "Lugged sole",
+      "Heel pull tab"
+    ],
+    "material": "Mesh upper, rubber sole",
+    "care": [
+      "Wipe with a damp cloth",
+      "Air dry away from heat",
+      "Store with shoe trees or tissue"
+    ],
+    "sizeSystem": "eu",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      {
+        "id": "black",
+        "name": "Black",
+        "hex": "#1b1b1c",
+        "image": "/images/products/terra-trail.webp"
+      }
+    ],
+    "gallery": [],
+    "videos": [],
+    "pairsWith": [
+      "parachute-cargo",
+      "rib-tank",
+      "studio-crew"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-25T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "arc-runner",
+    "name": "Arc Runner",
+    "department": "footwear",
+    "category": "sneakers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 82000,
+    "description": "Silver overlays, open mesh and a sculpted sole.",
+    "details": [
+      "Open mesh",
+      "Silver overlays",
+      "Sculpted sole"
+    ],
+    "material": "Mesh and synthetic upper, rubber sole",
+    "care": [
+      "Wipe with a damp cloth",
+      "Air dry away from heat",
+      "Store with shoe trees or tissue"
+    ],
+    "sizeSystem": "eu",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      {
+        "id": "silver",
+        "name": "Silver",
+        "hex": "#b9babb",
+        "image": "/images/products/arc-runner.webp"
+      },
+      {
+        "id": "ice",
+        "name": "Ice",
+        "hex": "#9db5c7",
+        "image": "/images/products/arc-runner-ice.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [],
+    "videos": [],
+    "pairsWith": [
+      "pleat-trouser",
+      "box-tee",
+      "fade-jeans"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-26T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "lug-loafer",
+    "name": "Lug Loafer",
+    "department": "footwear",
+    "category": "loafers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 89000,
+    "description": "A polished penny loafer set on a deep tread.",
+    "details": [
+      "Penny strap",
+      "Polished upper",
+      "Deep tread"
+    ],
+    "material": "Leather upper, rubber sole",
+    "care": [
+      "Wipe with a damp cloth",
+      "Air dry away from heat",
+      "Store with shoe trees or tissue"
+    ],
+    "sizeSystem": "eu",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      {
+        "id": "black",
+        "name": "Black",
+        "hex": "#151515",
+        "image": "/images/products/lug-loafer.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/lug-loafer-worn.webp",
+        "alt": "Lug Loafer worn in Look 04",
+        "kind": "worn",
+        "caption": "As styled in Look 04"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "loose-fit-denim",
+      "cropped-bomber",
+      "pleat-trouser"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-16T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "pace-low",
+    "name": "Pace Low",
+    "department": "footwear",
+    "category": "sneakers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 71000,
+    "description": "A slim suede upper on a honey gum sole.",
+    "details": [
+      "Slim profile",
+      "Suede upper",
+      "Gum sole"
+    ],
+    "material": "Suede upper, gum rubber sole",
+    "care": [
+      "Brush gently with a suede brush",
+      "Keep dry where possible",
+      "Do not machine wash"
+    ],
+    "sizeSystem": "eu",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      {
+        "id": "burgundy",
+        "name": "Burgundy",
+        "hex": "#5d1828",
+        "image": "/images/products/pace-low.webp"
+      },
+      {
+        "id": "forest",
+        "name": "Forest",
+        "hex": "#17512f",
+        "image": "/images/products/pace-low-forest.webp",
+        "preview": true
+      },
+      {
+        "id": "navy",
+        "name": "Navy",
+        "hex": "#1d2f74",
+        "image": "/images/products/pace-low-navy.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [],
+    "videos": [],
+    "pairsWith": [
+      "fade-jeans",
+      "heavyweight-tee",
+      "wide-leg-jeans"
+    ],
+    "isNew": false,
+    "createdAt": "2026-11-17T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "field-runner",
+    "name": "Field Runner",
+    "department": "footwear",
+    "category": "sneakers",
+    "gender": [
+      "unisex"
+    ],
+    "price": 78000,
+    "description": "A retro running profile with soft suede and tan overlays.",
+    "details": [
+      "Retro running shape",
+      "Tan overlays",
+      "Layered midsole"
+    ],
+    "material": "Suede upper, rubber sole",
+    "care": [
+      "Brush gently with a suede brush",
+      "Keep dry where possible",
+      "Do not machine wash"
+    ],
+    "sizeSystem": "eu",
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colours": [
+      {
+        "id": "sand",
+        "name": "Sand",
+        "hex": "#dccfb8",
+        "image": "/images/products/field-runner.webp"
+      },
+      {
+        "id": "mist",
+        "name": "Mist",
+        "hex": "#c3c6bb",
+        "image": "/images/products/field-runner-mist.webp",
+        "preview": true
+      }
+    ],
+    "gallery": [],
+    "videos": [],
+    "pairsWith": [
+      "drape-trouser",
+      "studio-crew",
+      "box-tee"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-21T00:00:00.000Z",
+    "status": "active"
+  },
+  {
+    "id": "halo-wrap",
+    "name": "Halo Wrap",
+    "department": "accessories",
+    "category": "sunglasses",
+    "gender": [
+      "unisex"
+    ],
+    "price": 39000,
+    "description": "Sculpted wraparound sunglasses with a continuous curved profile.",
+    "details": [
+      "Wraparound shape",
+      "Curved lens",
+      "Gloss finish"
+    ],
+    "material": "Acetate frame",
+    "care": [
+      "Rinse the lenses before wiping",
+      "Use the soft pouch or a microfibre cloth",
+      "Keep away from high heat"
+    ],
+    "sizeSystem": "one",
+    "sizes": [
+      "One size"
+    ],
+    "colours": [
+      {
+        "id": "gloss-black",
+        "name": "Gloss black",
+        "hex": "#101010",
+        "image": "/images/products/halo-wrap.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/products/halo-wrap-lens.webp",
+        "alt": "Halo Wrap lens and bridge",
+        "kind": "detail",
+        "caption": "Lens and bridge"
+      },
+      {
+        "src": "/images/products/halo-wrap-temple.webp",
+        "alt": "Halo Wrap temple",
+        "kind": "detail",
+        "caption": "Temple"
+      }
+    ],
+    "videos": [],
+    "pairsWith": [
+      "zip-overshirt",
+      "cropped-bomber",
+      "box-tee"
+    ],
+    "isNew": true,
+    "createdAt": "2026-11-22T00:00:00.000Z",
+    "status": "active"
+  }
+]

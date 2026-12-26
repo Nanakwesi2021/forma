@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FORMA® | Shop the Look</title>
+<meta name="description" content="Browse six styled looks from FORMA Accra. Explore the clothing, footwear and eyewear collection.">
+<link rel="stylesheet" href="style.css">
+<script defer src="store.js"></script>
+</head>
+<body>
+<header>
+<a class="logo" href="#looks" aria-label="Forma home">FORMA<sup>®</sup></a>
+<nav><a class="current" href="#looks">Lookbook</a><a href="#footwear">Footwear</a><a href="#eyewear">Eyewear</a></nav>
+<div class="actions">
+<button data-action="search" aria-label="Search" data-icon="search"></button>
+<button data-action="saved" aria-label="Saved pieces" data-icon="heart"></button>
+<button data-action="bag" aria-label="Shopping bag"><span data-icon="bag"></span><span id="count">Bag (0)</span></button>
+</div>
+</header>
+<main>
+<section id="looks">
+<div id="studio">
+<div class="intro"><h1>Try the Look.</h1><p>Six styled looks. Tap a point to shop a piece.</p></div>
+<button id="exit" class="circle" data-icon="close" data-action="exit" aria-label="Exit single look" hidden></button>
+<div id="lineup" aria-label="Look carousel">
+<div id="models"></div><div id="spots"></div>
+</div>
+<div class="controls"><button class="circle" data-icon="left" data-action="prev" aria-label="Previous look"></button>
+<div id="track"></div>
+<button class="circle" data-icon="right" data-action="next" aria-label="Next look"></button></div>
+</div>
+<aside id="selection" aria-label="Selected outfit"></aside>
+</section>
+<section id="footwear">
+<div class="shoeCopy"><span class="micro" id="shoeIndex"></span><h2 id="shoeName"></h2><p id="shoeCost"></p><button class="underline" data-action="shoeDetail">View details</button></div>
+<div id="orbit"></div>
+<div class="shoeControl"><button class="circle" data-action="shoePrev" aria-label="Previous shoe" data-icon="left"></button><button class="circle" data-action="shoeNext" aria-label="Next shoe" data-icon="right"></button></div>
+<div id="shoeSize"></div>
+</section>
+<section id="eyewear">
+<div><span class="micro">Forma Eyewear</span><h2>Halo Wrap</h2><button class="underline" data-action="glasses">Shop eyewear</button></div>
+</section>
+</main>
+<footer><a class="logo" href="#looks">FORMA<sup>®</sup></a><span>Accra, Ghana</span><a class="underline" href="#looks">Back to top</a></footer>
+<dialog id="panel" aria-label="Shop"><div class="wrap"><div class="panelHead"><h2 id="panelTitle"></h2><button class="circle" aria-label="Close" data-icon="close" data-action="close"></button></div><div id="body"></div></div></dialog>
+<div role="status" id="notification"></div>
+</body>
+</html>

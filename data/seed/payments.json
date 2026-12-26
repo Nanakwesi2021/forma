@@ -1,0 +1,23 @@
+[
+  {
+    "id": "momo",
+    "name": "Mobile Money",
+    "description": "MTN, Telecel and AT",
+    "provider": "sandbox",
+    "status": "active"
+  },
+  {
+    "id": "card",
+    "name": "Card",
+    "description": "Visa and Mastercard",
+    "provider": "sandbox",
+    "status": "active"
+  },
+  {
+    "id": "cod",
+    "name": "Pay on delivery",
+    "description": "Cash or Mobile Money when your order arrives",
+    "provider": "manual",
+    "status": "draft"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "shirts",
+    "name": "Shirts",
+    "department": "clothing"
+  },
+  {
+    "id": "tshirts",
+    "name": "T-shirts",
+    "department": "clothing"
+  },
+  {
+    "id": "sweatshirts",
+    "name": "Sweatshirts",
+    "department": "clothing"
+  },
+  {
+    "id": "jackets",
+    "name": "Jackets",
+    "department": "clothing"
+  },
+  {
+    "id": "trousers",
+    "name": "Trousers",
+    "department": "clothing"
+  },
+  {
+    "id": "jeans",
+    "name": "Jeans",
+    "department": "clothing"
+  },
+  {
+    "id": "dresses",
+    "name": "Dresses",
+    "department": "clothing"
+  },
+  {
+    "id": "sneakers",
+    "name": "Sneakers",
+    "department": "footwear"
+  },
+  {
+    "id": "loafers",
+    "name": "Loafers",
+    "department": "footwear"
+  },
+  {
+    "id": "bags",
+    "name": "Bags",
+    "department": "accessories"
+  },
+  {
+    "id": "watches",
+    "name": "Watches",
+    "department": "accessories"
+  },
+  {
+    "id": "sunglasses",
+    "name": "Sunglasses",
+    "department": "accessories"
+  },
+  {
+    "id": "jewellery",
+    "name": "Jewellery",
+    "department": "accessories"
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "studio-day",
+    "name": "Studio Day",
+    "modelId": "model-1",
+    "order": 1,
+    "status": "active",
+    "hotspots": [
+      {
+        "id": "h1",
+        "productId": "halo-wrap",
+        "x": 60.5,
+        "y": 12.2,
+        "match": "exact"
+      },
+      {
+        "id": "h2",
+        "productId": "zip-overshirt",
+        "x": 40,
+        "y": 34,
+        "match": "closest"
+      },
+      {
+        "id": "h3",
+        "productId": "wide-leg-jeans",
+        "x": 41,
+        "y": 66,
+        "match": "exact"
+      },
+      {
+        "id": "h4",
+        "productId": "court-low",
+        "x": 65,
+        "y": 94,
+        "match": "closest"
+      }
+    ]
+  },
+  {
+    "id": "off-duty",
+    "name": "Off Duty",
+    "modelId": "model-2",
+    "order": 2,
+    "status": "active",
+    "hotspots": [
+      {
+        "id": "h1",
+        "productId": "rib-tank",
+        "x": 56,
+        "y": 33.8,
+        "match": "exact"
+      },
+      {
+        "id": "h2",
+        "productId": "parachute-cargo",
+        "x": 42,
+        "y": 60,
+        "match": "exact"
+      },
+      {
+        "id": "h3",
+        "productId": "terra-trail",
+        "x": 35,
+        "y": 94,
+        "match": "closest"
+      }
+    ]
+  },
+  {
+    "id": "city-walk",
+    "name": "City Walk",
+    "modelId": "model-3",
+    "order": 3,
+    "status": "active",
+    "hotspots": [
+      {
+        "id": "h1",
+        "productId": "box-tee",
+        "x": 53,
+        "y": 36,
+        "match": "exact"
+      },
+      {
+        "id": "h2",
+        "productId": "pleat-trouser",
+        "x": 42,
+        "y": 67.5,
+        "match": "exact"
+      },
+      {
+        "id": "h3",
+        "productId": "arc-runner",
+        "x": 62,
+        "y": 93.5,
+        "match": "closest"
+      }
+    ]
+  },
+  {
+    "id": "after-hours",
+    "name": "After Hours",
+    "modelId": "model-4",
+    "order": 4,
+    "status": "active",
+    "hotspots": [
+      {
+        "id": "h1",
+        "productId": "cropped-bomber",
+        "x": 63,
+        "y": 33,
+        "match": "closest"
+      },
+      {
+        "id": "h2",
+        "productId": "loose-fit-denim",
+        "x": 39,
+        "y": 63,
+        "match": "exact"
+      },
+      {
+        "id": "h3",
+        "productId": "lug-loafer",
+        "x": 58,
+        "y": 94,
+        "match": "exact"
+      }
+    ]
+  },
+  {
+    "id": "gallery-opening",
+    "name": "Gallery Opening",
+    "modelId": "model-5",
+    "order": 5,
+    "status": "active",
+    "hotspots": [
+      {
+        "id": "h1",
+        "productId": "heavyweight-tee",
+        "x": 51,
+        "y": 35,
+        "match": "exact"
+      },
+      {
+        "id": "h2",
+        "productId": "fade-jeans",
+        "x": 36,
+        "y": 67.5,
+        "match": "exact"
+      },
+      {
+        "id": "h3",
+        "productId": "pace-low",
+        "x": 61,
+        "y": 93.4,
+        "match": "closest"
+      }
+    ]
+  },
+  {
+    "id": "sunday-club",
+    "name": "Sunday Club",
+    "modelId": "model-6",
+    "order": 6,
+    "status": "active",
+    "hotspots": [
+      {
+        "id": "h1",
+        "productId": "studio-crew",
+        "x": 51,
+        "y": 36,
+        "match": "exact"
+      },
+      {
+        "id": "h2",
+        "productId": "drape-trouser",
+        "x": 39,
+        "y": 67.5,
+        "match": "exact"
+      },
+      {
+        "id": "h3",
+        "productId": "field-runner",
+        "x": 62.5,
+        "y": 93.4,
+        "match": "closest"
+      }
+    ]
+  }
+]

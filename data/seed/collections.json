@@ -1,0 +1,47 @@
+[
+  {
+    "id": "daylight",
+    "name": "Daylight",
+    "description": "Easy layers and wide denim for the hours before sunset.",
+    "lookIds": [
+      "studio-day",
+      "off-duty",
+      "city-walk"
+    ],
+    "productIds": [
+      "halo-wrap",
+      "zip-overshirt",
+      "wide-leg-jeans",
+      "court-low",
+      "rib-tank",
+      "parachute-cargo",
+      "terra-trail",
+      "box-tee",
+      "pleat-trouser",
+      "arc-runner"
+    ],
+    "status": "active"
+  },
+  {
+    "id": "after-dark",
+    "name": "After Dark",
+    "description": "Leather, washed black and deep tones for the evening.",
+    "lookIds": [
+      "after-hours",
+      "gallery-opening",
+      "sunday-club"
+    ],
+    "productIds": [
+      "cropped-bomber",
+      "loose-fit-denim",
+      "lug-loafer",
+      "heavyweight-tee",
+      "fade-jeans",
+      "pace-low",
+      "studio-crew",
+      "drape-trouser",
+      "field-runner"
+    ],
+    "status": "active"
+  }
+]
